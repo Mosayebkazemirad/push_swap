@@ -51,6 +51,7 @@ typedef struct s_ps_bench
 	double			disorder;
 	int				strategy;
 	int				adaptive;
+	int				count_only;
 	int				enabled;
 	int				optimizer_on;
 	int				pending_len;

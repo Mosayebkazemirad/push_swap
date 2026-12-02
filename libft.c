@@ -25,6 +25,9 @@ void	ft_putstr(char *s)
 		return ;
 	ps_bench_record(s);
 	len = 0;
+	ps_bench_record(s);
+	if (ps_bench_data()->count_only)
+		return ;
 	while (s[len])
 		len++;
 	write(1, s, len);

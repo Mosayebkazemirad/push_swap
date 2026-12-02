@@ -24,7 +24,13 @@ void	ps_opt_write(t_ps_bench *bench, int kind)
 		"pb\n", "ra\n", "rb\n", "rr\n", "rra\n", "rrb\n", "rrr\n"
 	};
 	int	len;
-
+	if (!bench->count_only)
+		{
+			len = 0;
+			while (names[kind][len])
+				len++;
+			write(1, names[kind], len);
+		}
 	len = 0;
 	while (names[kind][len])
 		len++;
